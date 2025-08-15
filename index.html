@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>لعبة تجميع كلمة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <div class="header">
+      <div class="title">🎯 لعبة تجميع كلمة</div>
+      <div class="stats">
+        <div class="pill">الوقت: <b id="time">60</b>ث</div>
+        <div class="pill">النتيجة: <b id="score">0</b></div>
+        <div class="pill">المستوى: <b id="level">1</b></div>
+      </div>
+    </div>
+    <div class="card board">
+      <div class="row">
+        <span class="muted">رتّب الحروف لتكوين الكلمة الصحيحة:</span>
+      </div>
+      <div id="slots" class="slots"></div>
+      <div class="row">
+        <span class="muted">حروف متاحة:</span>
+      </div>
+      <div id="pool" class="pool"></div>
+      <div class="controls">
+        <button id="btnHint" class="btn-accent">💡 تلميح</button>
+        <button id="btnReset">🔄 إعادة الحروف</button>
+        <button id="btnCheck" class="btn-primary">✅ تحقق</button>
+        <button id="btnNext" class="btn-primary">➡️ كلمة تالية</button>
+        <button id="btnReveal" class="btn-danger">👀 إظهار الحل</button>
+      </div>
+      <div id="message" class="message"></div>
+      <div class="footer">
+        <div class="muted">نصيحة: اضغط على الحرف لوضعه في أول خانة فاضية. اضغط على الخانة لإرجاع الحرف.</div>
+        <div class="tiny">جميع الحقوق محفوظه - Zizo Samy</div>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
